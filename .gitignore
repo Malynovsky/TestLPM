@@ -1,0 +1,23 @@
+# Ignore bak-files
+*.bak
+# Ignore html-files
+*.html
+# Ignore o-files
+*.o
+
+# Ignore txt-files
+*.txt
+
+# Ignore files from directory Debug/
+Debug/
+
+# Ignore files from directory Release/
+Release/
+
+# Ignore files from directory Binary/
+Binary/
+
+# Ignore files from directory .metadata/
+.metadata/
+
+
